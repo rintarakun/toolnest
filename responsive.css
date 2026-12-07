@@ -1,0 +1,7 @@
+#mb{display:none;padding:9px 12px}
+@media(max-width:860px){
+aside{position:fixed;z-index:30;left:0;transform:translateX(-100%);transition:transform .25s;background:#0a0d22}
+body.open aside{transform:none}#mb{display:inline-flex}
+.main{padding:0 16px}.grid2{grid-template-columns:1fr}textarea{min-height:170px}
+}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.sq{width:calc(50% - 5px)}}

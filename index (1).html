@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOOLNEST — Free Online Tools</title>
+<meta name="description" content="TOOLNEST: free image, text, developer, design and productivity tools that run entirely in your browser. English, Uzbek, Russian.">
+<meta property="og:title" content="TOOLNEST — Free Online Tools">
+<meta property="og:description" content="20 free browser-based tools. Your files never leave your device.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div class="app">
+<aside aria-label="Categories">
+<a class="logo" href="#/"><i data-lucide="hexagon"></i>TOOLNEST</a>
+<nav id="nav"></nav>
+</aside>
+<div class="main">
+<header>
+<button id="mb" class="btn" aria-label="Menu"><i data-lucide="menu"></i></button>
+<input id="q" type="search" autocomplete="off" aria-label="Search tools">
+<select id="lg" aria-label="Language"><option value="0">EN</option><option value="1">UZ</option><option value="2">RU</option></select>
+</header>
+<main id="v"></main>
+<footer><span data-i="foot"></span> <a href="#/" data-i="all"></a></footer>
+</div>
+</div>
+<div id="ts" aria-live="polite"></div>
+<script src="https://unpkg.com/lucide@0.263.1/dist/umd/lucide.min.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/translations.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
